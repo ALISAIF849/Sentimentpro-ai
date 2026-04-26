@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Model files
+models/
+
+# Data files
+data/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local training/runtime logs
+logs/
