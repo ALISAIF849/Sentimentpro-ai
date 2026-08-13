@@ -6,12 +6,12 @@ SentimentPro AI is a full-stack sentiment analysis project for customer reviews.
 
 You provide a customer review such as:
 
-- "The food was great and the service was fast."
+- "The food was great and service was fast."
 - "The waiter was rude and the meal was cold."
 
 The system then:
 
-1. Sends the review from the frontend to the backend API.
+1. Sends review from the frontend to the backend API.
 2. The backend loads the latest trained model checkpoint.
 3. The model predicts whether the review is positive or negative.
 4. The backend returns the sentiment and confidence score.
